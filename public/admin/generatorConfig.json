@@ -1,0 +1,31 @@
+{
+  "theme": "acessórios essenciais para café & cafeteiras premium",
+  "categories": [
+    {
+      "value": "acess-rios-essenciais-para-caf-cafeteiras-premium",
+      "label": "Acessórios essenciais para café & cafeteiras premium"
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Acessórios essenciais para café & cafeteiras premium"
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-acess-rios-essenciais-para-caf-cafeteiras-premium-1.jpg",
+      "label": "Acessórios essenciais para café & cafeteiras premium Premium"
+    },
+    {
+      "value": "/recommended-acess-rios-essenciais-para-caf-cafeteiras-premium-2.jpg",
+      "label": "Acessórios essenciais para café & cafeteiras premium Custo-Benefício"
+    },
+    {
+      "value": "/recommended-acess-rios-essenciais-para-caf-cafeteiras-premium-3.jpg",
+      "label": "Melhores Acessórios essenciais para café & cafeteiras premium"
+    }
+  ]
+}
